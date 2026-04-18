@@ -1,0 +1,22 @@
+Subject: Referral partnership — {{COMPANY}}
+
+Hi {{FIRST_NAME}},
+
+{{PERSONALISATION_OPENER}}
+
+I'm Adam Mokhtar — I run Diogel Architecture (we trade as RePlanIt). We
+do planning and building regulations drawings for home extensions and loft
+conversions across {{GEOGRAPHY}}.
+
+I'm looking to build a small list of builders I can refer clients to when
+their project gets approved. In return, I'd hope that when your clients
+ask you whether they need an architect, you'd point them our way.
+
+No fees, no formal arrangement — just two local businesses helping each
+other out.
+
+Would you be open to a quick call to see if it's a good fit?
+
+Adam
+{{SENDER_PHONE}}
+{{SENDER_EMAIL}}

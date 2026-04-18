@@ -1,0 +1,14 @@
+[
+  {
+    "id": "b001",
+    "name": "Dave Parry",
+    "company": "Parry Building Services",
+    "postcode_prefix": "LL65",
+    "geography": "Holyhead, Anglesey",
+    "phone": "",
+    "email": "",
+    "website": "https://parrybuilding.co.uk",
+    "notes": "Does a lot of extensions on the island. Recommended by two clients.",
+    "crm_contact_id": null
+  }
+]

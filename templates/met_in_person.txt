@@ -1,0 +1,14 @@
+Subject: Good to speak — next steps
+
+Hi {{FIRST_NAME}},
+
+Great to {{MET_HOW}} earlier. {{MEETING_NOTE}}
+
+As discussed, I'll add you to my recommended builder list for clients in
+{{GEOGRAPHY}} — and I'd hope that when the right client comes your way,
+you'll return the favour.
+
+I'll send over a one-pager on what we do so you've got something to hand
+to clients if needed.
+
+Adam

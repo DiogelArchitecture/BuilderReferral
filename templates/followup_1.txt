@@ -1,0 +1,15 @@
+Subject: Re: Referral partnership — {{COMPANY}}
+
+Hi {{FIRST_NAME}},
+
+Just following up on my email from {{FIRST_CONTACT_DATE}}.
+
+I know you're busy — happy to keep this brief. If the referral partnership
+idea sounds interesting, even a 10-minute call would be enough to work out
+if it makes sense.
+
+If the timing's not right or it's not what you're looking for, no worries
+at all — just let me know and I won't bother you again.
+
+Adam
+{{SENDER_PHONE}}
